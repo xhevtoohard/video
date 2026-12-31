@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<title>Rafuna SEO, 2027</title>
+<style>
+  @font-face { font-family: 'Archivo'; src: url('./archivo-rafuna.woff2') format('woff2'); font-weight: 400 700; }
+  html, body { margin: 0; background: #061d29; }
+  #film { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #061d29; font-family: 'Archivo', sans-serif; }
+  #world { position: absolute; left: 0; top: 0; width: 1080px; height: 2000px; transform-origin: 540px 1200px; }
+  canvas { position: absolute; left: 0; top: 0; }
+  .plate { position: absolute; left: 0; top: 0; transform-origin: 0 0; color: #061d29; font-weight: 650; letter-spacing: -.04em; white-space: nowrap; display: flex; align-items: center; justify-content: center; }
+  #roof { width: 1700px; height: 720px; font-size: 270px; } #sign { width: 1920px; height: 450px; font-size: 290px; }
+  .t { position: absolute; left: 60px; right: 60px; text-align: center; font-weight: 640; font-size: 104px; line-height: 1.0; letter-spacing: -.04em; opacity: 0; color: #0a2e40; }
+  .n { color: #f7f9f7; } .t .w { display: inline-block; }
+  #end { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; opacity: 0; }
+</style>
+</head>
+<body>
+<div id="film">
+  <div id="world"><canvas id="c" width="1080" height="2000"></canvas><div class="plate" id="roof">Biznesi juaj</div><div class="plate" id="sign">Biznesi juaj</div></div>
+  <canvas id="fx" width="1080" height="1920"></canvas>
+  <div class="t" id="a" style="top:1130px">Sa klientë ju<br>kërkuan në Google?</div>
+  <div class="t" id="b" style="top:1180px">Sa prej tyre<br>gjetën dikë tjetër?</div>
+  <div class="t" id="d" style="top:205px;font-size:112px">Në 2027,<br>ju ngrisim.</div>
+  <div class="t n" id="e" style="top:270px;font-size:124px">Krejt bashkë:</div>
+  <div class="t n" id="f" style="top:235px;font-size:132px">Gëzuar<br>Vitin e Ri</div>
+  <div id="end"></div>
+  <div class="t n" id="g" style="top:985px;font-size:96px">Shihemi në krye.</div>
+  <div class="t n" id="h" style="top:1108px;font-size:46px;font-weight:480;letter-spacing:-.015em;color:#a9bec7">@rafunaseo · +383 44 114 055</div>
+</div>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

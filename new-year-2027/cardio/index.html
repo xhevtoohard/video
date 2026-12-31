@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<title>Dr. Agron Qerimi, 2027</title>
+<link rel="stylesheet" href="./brand.css">
+<style>
+  html, body { margin: 0; background: #000; }
+  #film { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: var(--font); font-weight: var(--w, 480); }
+  canvas { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+  .t { position: absolute; left: 84px; right: 84px; text-align: center; color: #fff4ee; font-size: 92px; line-height: 1.08; letter-spacing: -.03em; opacity: 0; }
+  .t .w { display: inline-block; will-change: transform; }
+  .dark { color: var(--ink); }
+  #shade { position: absolute; inset: 0; }
+  #n { font-size: 620px; line-height: 1; top: 560px; letter-spacing: -.05em; font-weight: 480; }
+  .yr { position: absolute; color: var(--ink); font-size: 380px; line-height: 1; letter-spacing: -.02em; font-weight: 520; opacity: 0; transform-origin: 50% 50%; }
+</style>
+</head>
+<body>
+<div id="film">
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <div id="shade"></div>
+  <div class="t" id="t1" style="top:290px">Në vitin 2026,<br>zemra juaj rrahu</div>
+  <div class="t" id="t1b" style="top:520px;font-size:122px">rreth 37 milionë<br>herë.</div>
+  <div class="t" id="t2" style="top:290px;font-size:108px">Kur rruga<br>ngushtohet,</div>
+  <div class="t" id="n"></div>
+  <div class="t" id="t3" style="top:1330px;font-size:150px">e hapim.</div>
+  <div class="yr" id="y1">2</div><div class="yr" id="y3">2</div><div class="yr" id="y4">7</div>
+  <div class="t dark" id="t4" style="top:330px;font-size:112px">Gëzuar<br>Vitin e Ri</div>
+  <div class="t dark" id="t5" style="top:1085px;font-size:78px">Shëndet, nga zemra.</div>
+  <div class="t dark" id="t6" style="top:1235px"><div id="sig"></div></div>
+</div>
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="./film.js"></script>
+</body>
+</html>

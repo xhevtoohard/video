@@ -1,0 +1,10 @@
+{
+  "name": "new-year-2027",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/archivo": "*",
+    "@fontsource-variable/bodoni-moda": "*",
+    "three": "0.175.0"
+  }
+}

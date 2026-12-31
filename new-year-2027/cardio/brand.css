@@ -1,0 +1,4 @@
+/* Type and colours of agronqerimi.com: Wix Madefor, navy ink, the blue of the cross, pale blue ground. */
+@font-face { font-family: 'Film'; src: url('./display.woff2') format('woff2'); font-weight: 400 800; }
+@font-face { font-family: 'FilmText'; src: url('./text.woff2') format('woff2'); font-weight: 400 800; }
+:root { --font: 'Film', sans-serif; --w: 560; --ink: #0b2142; --accent: #0b56c4; --ground: #eff5fc; }
