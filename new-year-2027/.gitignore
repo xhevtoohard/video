@@ -2,3 +2,5 @@ node_modules/
 work/
 *.wav
 seo/frames/
+# holds the owner's voice recording
+out/rafuna-seo-2027-me-ze.mp4
